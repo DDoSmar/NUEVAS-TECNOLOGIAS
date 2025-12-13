@@ -1,0 +1,143 @@
+{
+  "name": "Live 4 Style - Accesorios de Moda",
+  "short_name": "L4Style",
+  "description": "Tienda de relojes y accesorios de moda. Estilo, calidad y personalidad en cada pieza.",
+  "start_url": "/live4style/index.php",
+  "scope": "/live4style/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#0a74da",
+  "lang": "es-CO",
+  "dir": "ltr",
+  "categories": ["shopping", "lifestyle"],
+  "screenshots": [
+    {
+      "src": "/live4style/img/screenshot-mobile.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Vista de catálogo de productos"
+    },
+    {
+      "src": "/live4style/img/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Vista de escritorio"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/live4style/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/live4style/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/live4style/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/live4style/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/live4style/icons/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/live4style/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/live4style/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/live4style/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver Productos",
+      "short_name": "Productos",
+      "description": "Explora nuestro catálogo de relojes",
+      "url": "/live4style/productos.php",
+      "icons": [
+        {
+          "src": "/live4style/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Contacto",
+      "short_name": "Contactar",
+      "description": "Contáctanos directamente",
+      "url": "/live4style/contacto.php",
+      "icons": [
+        {
+          "src": "/live4style/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Carrito",
+      "short_name": "Carrito",
+      "description": "Ver carrito de compras",
+      "url": "/live4style/carrito.php",
+      "icons": [
+        {
+          "src": "/live4style/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/live4style/compartir.php",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "gcm_sender_id": "103953800507",
+  "protocol_handlers": [
+    {
+      "protocol": "web+live4style",
+      "url": "/live4style/producto.php?id=%s"
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}
